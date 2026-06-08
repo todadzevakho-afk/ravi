@@ -1,0 +1,73 @@
+body{
+    margin: 0;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7f1f1;
+}
+
+.tank{
+    width: 120px;
+    height: 60px;
+    background-color: green;
+    border-radius: 8px;
+    position: relative;
+    animation: shoot 1s infinite;
+}
+
+.barell{
+    width: 50px;
+    height: 10px;
+    background-color: #333;
+    position: absolute;
+    top: 25px;
+    right: -50px;
+
+}
+ @keyframes shoot{
+    0%{
+        transform: translateX(0);
+
+    }
+    10%{
+        transform: translateX(-20px);
+    }
+    100%{
+        transform: translate(0);
+    }
+ }
+
+ .tyvia{
+    width: 10px;
+    height: 10px;
+    background-color: #ff9800;
+    border-radius: 50%;
+    position: absolute;
+    top: 25px;
+    right: -50px;
+    animation: tyvia 1s infinite linear;
+
+ }
+
+
+ @keyframes tyvia{
+    0%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+    20%{
+        opacity: 0;
+    }
+    40%{
+        opacity: 1;
+    }
+     50%{
+        transform: translateX(250px);
+        opacity: 0;
+     }
+     100%{
+        transform: translateX(250px);
+        opacity: 1;
+     }
+ }
